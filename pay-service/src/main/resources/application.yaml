@@ -1,0 +1,18 @@
+server:
+  port: 8085
+
+feign:
+  okhttp:
+    enabled: true # 开启OKHttp功能
+
+hm:
+  db:
+    database: hm-pay
+  swagger:
+    title: 黑马商城支付接口文档
+    package: com.hmall.pay.controller
+  jwt: # pay模块的SecurityConfig/JwtTool需要，不能删
+    location: classpath:hmall.jks
+    alias: hmall
+    password: hmall123
+    tokenTTL: 30m
